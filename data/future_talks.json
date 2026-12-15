@@ -1,55 +1,69 @@
-{"FALL 2026":[
+{"SPRING 2027": [
   {
-      "date": " August 21",
-      "speaker": "Barbara Giunti",
-      "institution": "SUNY Albany"
-    },
-    {
-      "date": " August 28",
-      "speaker": "Louis Kauffman",
-      "institution": "UIC and SKCM²"
-    },
-     {
-      "date": "September 4",
-      "speaker": "Kelin Xia",
-      "institution": "Nanyang Technological University"
-    },
-    {
-      "date": "September 18",
-      "speaker": "Tancredi Schettini Gherardini",
-      "institution": "University of Bonn"
-    },
-    {
-      "date": "October 2",
-      "speaker": "Pengyu Liu",
-      "institution": "University of Rhode Island"
-    },
-    {
-      "date": "October 16",
-      "speaker": "Louis Kauffman",
-      "institution": "UIC and SKCM²"
-    },
-    {
-      "date": "October 30",
-      "speaker": "Iolo Jones",
-      "institution": "University of Oxford"
-    },
-    {
-      "date": "November 13",
-      "speaker": "Louis Kauffman",
-      "institution": "UIC and SKCM²",
-      "specialLecture": true
-       },
-    {
-      "date": "November 27",
-      "speaker": "Davorin Lešnik",
-      "institution": "University of Ljubljana"
-    },
-    {
-      "date": "December 11",
-      "speaker": "Yasuhide Fukumoto",
-      "institution": "Kyushu University & IMI"
-    }
-  
-  ]
+    "date": "January 15",
+    "speaker": "Javier Gómez Serrano",
+    "institution": "Brown University"
+  },
+  {
+    "date": "January 29",
+    "speaker": "Alexander R. Klotz",
+    "institution": "California State University"
+  },
+  {
+    "date": "February 12",
+    "speaker": "Chris Kapulkin",
+    "institution": "Vanderbilt University"
+  },
+  {
+    "date": "February 26",
+    "speaker": "Nelly Sélem-Mojica",
+    "institution": "Centro de Ciencias Matemáticas UNAM"
+  },
+  {
+    "date": "March 12",
+    "speaker": "Jason Parsley",
+    "institution": "Wake Forest University"
+  },
+  {
+    "date": "March 19",
+    "speaker": "Richard Hepworth-Young",
+    "institution": "University of Aberdeen"
+  },
+  {
+    "date": "April 2",
+    "speaker": "Andrey Leonov",
+    "institution": "Hiroshima University"
+  },
+  {
+    "date": "April 16",
+    "speaker": "Frank Morgan",
+    "institution": "Williams College"
+  },
+  {
+    "date": "April 23",
+    "speaker": "Hubert Wagner",
+    "institution": "University of Florida"
+  },
+  {
+    "date": "April 30",
+    "speaker": "Michael Bleher",
+    "institution": "Heidelberg University"
+  },
+  {
+    "date": "May 14",
+    "speaker": "Vinicio Gómez-Gutiérrez",
+    "institution": "FC UNAM"
+  },
+  {
+    "date": "May 28",
+    "speaker": "De Witt Sumners",
+    "institution": "Florida State University",
+    "specialLecture": true
+  },
+  {
+    "date": "June 11",
+    "speaker": "Sean Colloms",
+    "institution": "University of Glasgow"
+  }
+]
 }

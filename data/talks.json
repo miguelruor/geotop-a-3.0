@@ -1,4 +1,14 @@
 {
+    "220": {
+	    "speaker_id": 191,
+	    "date": "January 15, 2027",
+	    "date2": "20270115",
+	    "title": "TBA",
+	    "keywords": ["TBA"],
+	    "abstract": "TBA",
+	    "season": "SPRING 2027",
+	    "video": null
+      	},
     "219": {
 	    "speaker_id": 190,
 	    "date": "December 11, 2026",
